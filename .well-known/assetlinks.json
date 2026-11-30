@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": { "namespace": "android_app", "package_name": "lk.zinema.app", "sha256_cert_fingerprints": ["3A:E2:EA:8A:EF:5B:E8:F5:09:DC:DE:94:83:5F:D4:1A:CB:2E:BF:99:E3:0F:AC:48:52:20:D5:8F:1D:30:0D:47"] }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": { "namespace": "android_app", "package_name": "lk.zinema.app.debug", "sha256_cert_fingerprints": ["36:4D:69:B1:EA:43:6E:AF:E8:C0:E0:B2:56:93:8E:35:9B:9C:DB:6D:15:FF:D0:EA:4D:A7:19:E9:89:15:5C:F3"] }
+  }
+]
